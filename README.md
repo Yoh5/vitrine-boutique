@@ -1,4 +1,22 @@
-# Dar Hdiya — boutique en ligne de démonstration
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img alt="vitrine-boutique" src="docs/logo-light.svg" width="520">
+  </picture>
+</p>
+
+<p align="center"><b>Boutique en ligne FR/AR/EN de démonstration : la page affiche, la base décide des prix et du stock.</b></p>
+
+<p align="center">
+  <a href="https://dar-hdiya-demo.netlify.app"><img alt="démo: en ligne" src="https://img.shields.io/badge/d%C3%A9mo-en%20ligne-9a3412?style=for-the-badge&labelColor=1f2328"></a>
+  <img alt="stack: Astro + PostgreSQL" src="https://img.shields.io/badge/stack-Astro%20%2B%20PostgreSQL-3a4048?style=for-the-badge&labelColor=1f2328">
+</p>
+
+<p align="center">
+  <a href="#la-page-affiche-la-base-décide">La base décide</a> •
+  <a href="#lancer-en-local">Lancer en local</a> •
+  <a href="#limites-dites-franchement">Limites</a>
+</p>
 
 **En ligne : https://dar-hdiya-demo.netlify.app** (base Supabase, offre gratuite)
 

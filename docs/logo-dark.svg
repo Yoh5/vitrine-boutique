@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 170" width="550" height="170" role="img" aria-label="vitrine-boutique">
+  <title>vitrine-boutique</title>
+  <rect x="8" y="8" width="154" height="154" rx="3" fill="none" stroke="#f2f2ee" stroke-width="2"/>
+  <rect x="16" y="16" width="138" height="138" rx="2" fill="none" stroke="#fdba74" stroke-width="1.5"/>
+  <g transform="translate(25.8 19.9) scale(0.74)"><path d="M28 56 h104 l-8 100 h-88 z" fill="#f2f2ee"/><path d="M56 64 V46 a24 24 0 0 1 48 0 V64" fill="none" stroke="#f2f2ee" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="80" cy="106" r="18" fill="#fdba74"/></g>
+  <text x="192.0" y="94.0" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" fill="#f2f2ee" textLength="328.0" lengthAdjust="spacingAndGlyphs">Dar Hdiya</text>
+  <rect x="194" y="110" width="64" height="3" fill="#fdba74"/>
+  <text x="194.0" y="146.0" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#f2f2ee" letter-spacing="8" textLength="162.3" lengthAdjust="spacingAndGlyphs">BOUTIQUE</text>
+</svg>
